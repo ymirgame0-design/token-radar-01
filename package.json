@@ -1,0 +1,9 @@
+{
+  "name": "token-radar-01-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "tsx": "^4.7.0"
+  }
+}
